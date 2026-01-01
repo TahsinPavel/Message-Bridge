@@ -1,0 +1,58 @@
+﻿# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# ---- Environment / secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- Packaging / build ----
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ---- Test / coverage ----
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# ---- Type checking / lint caches ----
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+
+# ---- Logs / runtime ----
+*.log
+
+# ---- IDEs ----
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- FastAPI / docs tooling (optional) ----
+.cache/
+
+# ---- Local tooling ----
+.python-version
